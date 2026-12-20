@@ -2,11 +2,12 @@
 
 A local document search engine and a small benchmark for changing how it ranks matches. Try the same query with equal weights for titles and body text or give titles a higher weight. The index runs in memory using SQLite FTS5.
 
-## Run it
+## Quick start
 
-Use Python 3.10 or later with SQLite FTS5 available. The project uses the Python standard library.
+Use Python 3.10 or later with SQLite FTS5 available. Start from the top level of the GitHub checkout. The demo uses the bundled `data/documents.json` and `data/queries.json` files.
 
-```bash
+```sh
+cd search-ranking-lab
 python search_lab.py search "cache invalidation" --ranker standard
 python search_lab.py search "cache invalidation" --ranker title
 python search_lab.py evaluate --limit 3 --details

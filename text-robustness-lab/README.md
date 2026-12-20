@@ -2,11 +2,12 @@
 
 How does a small text classifier handle typos? This CPU-only benchmark compares word and character TF-IDF features using the same logistic regression classifier. It reports macro-F1 on clean and corrupted text alongside the compressed size of each trained pipeline.
 
-## Run it
+## Quick start
 
-With Python 3.10 or later, run these commands from the repository folder.
+Use Python 3.10 or later. From the top level of the GitHub checkout, run these commands with the bundled sample data.
 
-```bash
+```sh
+cd text-robustness-lab
 python -m pip install -r requirements.txt
 python text_lab.py
 python text_lab.py --rates 0 0.05 0.15 0.30 --trials 10 --seed 42 --csv results.csv

@@ -4,14 +4,14 @@ How many items should a bakery make tomorrow if each missed sale costs three uni
 
 [Read the project write-up and view the cover image](project-writeup.md).
 
-## Run from the repository root
+## Quick start
 
-Use Python 3.10+ with the standard library. No downloads or training step are required.
+Use Python 3.10 or later. From the top level of the GitHub checkout, run these commands. The demo generates its sample demand data, so Python’s standard library is all you need.
 
 ```sh
 cd 2026-12-20-bakery-forecast
-python3 forecast.py
-python3 -m unittest -v
+python forecast.py
+python -m unittest -v
 ```
 
 ## Experiment

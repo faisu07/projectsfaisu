@@ -2,8 +2,26 @@
 
 Small, CPU-friendly projects with runnable code, sample data, and instructions.
 
+## Quick start
+
+Use Git and Python 3.10 or later. To try the search demo, use a Python build with SQLite FTS5 and run the following commands.
+
+```sh
+git clone https://github.com/faisu07/projectsfaisu.git
+cd projectsfaisu
+python search-ranking-lab/search_lab.py search "cache invalidation"
+```
+
+The command displays ranked matches from the included synthetic documentation. Follow a project link below for its own setup and demo commands.
+
+## Projects
+
 - [Text Robustness Lab](text-robustness-lab/) compares word and character features on clean text and text with typos.
 - [Search Ranking Lab](search-ranking-lab/) compares two SQLite search rankings and evaluates them on labeled queries.
 - [Bakery Forecast](2026-12-20-bakery-forecast/) compares three baking policies when missed sales cost more than leftovers.
 
 Each project has its own setup instructions, example commands, and an explanation of how it works.
+
+## License
+
+The original source code and tests are available under the [MIT License](LICENSE). Check each project’s data notes for the source and terms of any third-party datasets or models.
