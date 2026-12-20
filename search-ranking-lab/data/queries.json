@@ -1,0 +1,12 @@
+[
+  {"query": "cache invalidation", "relevant": ["cache"]},
+  {"query": "stale page after edit", "relevant": ["cache"]},
+  {"query": "copy live database", "relevant": ["sqlite"]},
+  {"query": "CSV separator", "relevant": ["csv"]},
+  {"query": "structured file fields", "relevant": ["json"]},
+  {"query": "search index", "relevant": ["index"]},
+  {"query": "rank relevant search results", "relevant": ["ranking"]},
+  {"query": "evaluate a classifier", "relevant": ["metrics", "splits"]},
+  {"query": "macro F1", "relevant": ["metrics"]},
+  {"query": "word character n grams", "relevant": ["features"]}
+]

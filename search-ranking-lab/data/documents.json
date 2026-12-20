@@ -1,0 +1,52 @@
+[
+  {
+    "id": "cache",
+    "title": "Cache invalidation",
+    "body": "Refreshing a cached page is useful after an edit. Set a short expiration for content that changes often."
+  },
+  {
+    "id": "deploy",
+    "title": "Deploy a web app",
+    "body": "Publish the release after the tests pass. Follow the cache invalidation procedure if the deployment changes bundled assets."
+  },
+  {
+    "id": "sqlite",
+    "title": "SQLite backups",
+    "body": "Use the backup command to copy a live database. Validate the destination by restoring it to a scratch directory."
+  },
+  {
+    "id": "csv",
+    "title": "Import tabular data",
+    "body": "A CSV import contains a header row. Choose the correct separator and review missing values before analysis."
+  },
+  {
+    "id": "json",
+    "title": "Read JSON files",
+    "body": "Load a structured file as an array of objects. Check required fields and reject malformed records before indexing."
+  },
+  {
+    "id": "index",
+    "title": "Build a search index",
+    "body": "Index document titles and body text. Rebuild the index when source files change to keep search results up to date."
+  },
+  {
+    "id": "ranking",
+    "title": "Evaluate search quality",
+    "body": "Create labeled queries and record relevant document IDs. Use reciprocal rank to measure how early the first relevant result appears."
+  },
+  {
+    "id": "splits",
+    "title": "Train and test splits",
+    "body": "Hold out evaluation examples. Learn preprocessing and classifier weights using training data only."
+  },
+  {
+    "id": "metrics",
+    "title": "Metrics for imbalanced classes",
+    "body": "Report macro-F1 to give the same weight to each class. A confusion matrix shows which labels a model mixes up."
+  },
+  {
+    "id": "features",
+    "title": "Text features",
+    "body": "Use word or character n-grams as inputs for a text classifier. Compare both feature types with the same data split."
+  }
+]
