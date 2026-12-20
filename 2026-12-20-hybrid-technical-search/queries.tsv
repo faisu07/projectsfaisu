@@ -1,0 +1,16 @@
+exact	EXPORT_TIMEOUT	EXPORT_TIMEOUT
+exact	UPLOAD_LIMIT	UPLOAD_LIMIT
+exact	TOKEN_EXPIRED	TOKEN_EXPIRED
+exact	HOOK_DUPLICATE	HOOK_DUPLICATE
+exact	SYNC_DELAY	SYNC_DELAY
+exact	MAIL_BOUNCE	MAIL_BOUNCE
+exact	DISK_FULL	DISK_FULL
+exact	QUERY_TIMEOUT	QUERY_TIMEOUT
+paraphrase	Why does my report download keep timing out?	EXPORT_TIMEOUT
+paraphrase	Can I submit a bigger input file?	UPLOAD_LIMIT
+paraphrase	My authentication key is no longer valid	TOKEN_EXPIRED
+paraphrase	Each callback arrives twice	HOOK_DUPLICATE
+paraphrase	The follower is behind the primary	SYNC_DELAY
+paraphrase	Messages never reach the inbox	MAIL_BOUNCE
+paraphrase	There is no room for another snapshot	DISK_FULL
+paraphrase	Slow SQL runs hit a time cap	QUERY_TIMEOUT

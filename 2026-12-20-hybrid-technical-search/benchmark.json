@@ -1,0 +1,198 @@
+{
+  "source": "Original synthetic guides.tsv, contexts.txt and queries.tsv",
+  "documents": 20,
+  "summary": {
+    "exact": {
+      "count": 8,
+      "bm25": {
+        "MRR@10": 1.0,
+        "Recall@10": 1.0
+      },
+      "embedding": {
+        "MRR@10": 1.0,
+        "Recall@10": 1.0
+      },
+      "rrf": {
+        "MRR@10": 1.0,
+        "Recall@10": 1.0
+      }
+    },
+    "paraphrase": {
+      "count": 8,
+      "bm25": {
+        "MRR@10": 0.1562,
+        "Recall@10": 0.25
+      },
+      "embedding": {
+        "MRR@10": 0.875,
+        "Recall@10": 0.875
+      },
+      "rrf": {
+        "MRR@10": 0.8125,
+        "Recall@10": 0.875
+      }
+    }
+  },
+  "cases": [
+    {
+      "kind": "exact",
+      "query": "EXPORT_TIMEOUT",
+      "gold": "EXPORT_TIMEOUT",
+      "ranks": {
+        "bm25": 1,
+        "embedding": 1,
+        "rrf": 1
+      }
+    },
+    {
+      "kind": "exact",
+      "query": "UPLOAD_LIMIT",
+      "gold": "UPLOAD_LIMIT",
+      "ranks": {
+        "bm25": 1,
+        "embedding": 1,
+        "rrf": 1
+      }
+    },
+    {
+      "kind": "exact",
+      "query": "TOKEN_EXPIRED",
+      "gold": "TOKEN_EXPIRED",
+      "ranks": {
+        "bm25": 1,
+        "embedding": 1,
+        "rrf": 1
+      }
+    },
+    {
+      "kind": "exact",
+      "query": "HOOK_DUPLICATE",
+      "gold": "HOOK_DUPLICATE",
+      "ranks": {
+        "bm25": 1,
+        "embedding": 1,
+        "rrf": 1
+      }
+    },
+    {
+      "kind": "exact",
+      "query": "SYNC_DELAY",
+      "gold": "SYNC_DELAY",
+      "ranks": {
+        "bm25": 1,
+        "embedding": 1,
+        "rrf": 1
+      }
+    },
+    {
+      "kind": "exact",
+      "query": "MAIL_BOUNCE",
+      "gold": "MAIL_BOUNCE",
+      "ranks": {
+        "bm25": 1,
+        "embedding": 1,
+        "rrf": 1
+      }
+    },
+    {
+      "kind": "exact",
+      "query": "DISK_FULL",
+      "gold": "DISK_FULL",
+      "ranks": {
+        "bm25": 1,
+        "embedding": 1,
+        "rrf": 1
+      }
+    },
+    {
+      "kind": "exact",
+      "query": "QUERY_TIMEOUT",
+      "gold": "QUERY_TIMEOUT",
+      "ranks": {
+        "bm25": 1,
+        "embedding": 1,
+        "rrf": 1
+      }
+    },
+    {
+      "kind": "paraphrase",
+      "query": "Why does my report download keep timing out?",
+      "gold": "EXPORT_TIMEOUT",
+      "ranks": {
+        "bm25": 4,
+        "embedding": 1,
+        "rrf": 1
+      }
+    },
+    {
+      "kind": "paraphrase",
+      "query": "Can I submit a bigger input file?",
+      "gold": "UPLOAD_LIMIT",
+      "ranks": {
+        "bm25": 1,
+        "embedding": 1,
+        "rrf": 1
+      }
+    },
+    {
+      "kind": "paraphrase",
+      "query": "My authentication key is no longer valid",
+      "gold": "TOKEN_EXPIRED",
+      "ranks": {
+        "bm25": null,
+        "embedding": 1,
+        "rrf": 1
+      }
+    },
+    {
+      "kind": "paraphrase",
+      "query": "Each callback arrives twice",
+      "gold": "HOOK_DUPLICATE",
+      "ranks": {
+        "bm25": null,
+        "embedding": 1,
+        "rrf": 2
+      }
+    },
+    {
+      "kind": "paraphrase",
+      "query": "The follower is behind the primary",
+      "gold": "SYNC_DELAY",
+      "ranks": {
+        "bm25": null,
+        "embedding": 1,
+        "rrf": 1
+      }
+    },
+    {
+      "kind": "paraphrase",
+      "query": "Messages never reach the inbox",
+      "gold": "MAIL_BOUNCE",
+      "ranks": {
+        "bm25": null,
+        "embedding": 1,
+        "rrf": 1
+      }
+    },
+    {
+      "kind": "paraphrase",
+      "query": "There is no room for another snapshot",
+      "gold": "DISK_FULL",
+      "ranks": {
+        "bm25": null,
+        "embedding": null,
+        "rrf": null
+      }
+    },
+    {
+      "kind": "paraphrase",
+      "query": "Slow SQL runs hit a time cap",
+      "gold": "QUERY_TIMEOUT",
+      "ranks": {
+        "bm25": null,
+        "embedding": 1,
+        "rrf": 1
+      }
+    }
+  ]
+}

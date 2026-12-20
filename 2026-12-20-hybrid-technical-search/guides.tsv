@@ -1,0 +1,20 @@
+EXPORT_TIMEOUT	Export deadline exceeded	Reduce the date range and retry the report export in smaller batches.
+DOWNLOAD_FAILED	Download interrupted	Resume the file download from the browser after reconnecting.
+REPORT_EMPTY	Empty report	Check the date filter and workspace selection before generating a report.
+SESSION_TIMEOUT	Session deadline exceeded	Sign in again after an idle browser session expires.
+UPLOAD_LIMIT	Upload too large	Split the input file into smaller batches before upload.
+TOKEN_EXPIRED	Expired access token	Request a fresh credential and retry the API call.
+RATE_LIMIT	Request quota exceeded	Wait for the retry interval before sending another API request.
+HOOK_DUPLICATE	Duplicate webhook events	Store the event identifier and ignore repeated deliveries.
+SYNC_DELAY	Delayed replica sync	Inspect replication lag before reading from a secondary node.
+CACHE_STALE	Stale cache entries	Invalidate the affected keys after publishing an update.
+IMPORT_FORMAT	Invalid import format	Convert the source file to UTF8 and check column delimiters.
+MAIL_BOUNCE	Email delivery rejected	Verify the recipient address and inspect the rejection message.
+INDEX_PENDING	Search index pending	Wait for the indexing job before searching new records.
+EXPORT_DENIED	Export permission denied	Request the exporter role from a workspace administrator.
+LOGIN_LOCKED	Login temporarily locked	Wait for the cooldown after repeated failed sign in attempts.
+HOOK_TIMEOUT	Webhook deadline exceeded	Acknowledge each event before starting long processing jobs.
+REPORT_DELAY	Delayed report generation	Check the scheduler queue for a pending report job.
+DISK_FULL	Storage capacity exhausted	Remove obsolete snapshots to free disk space.
+CERT_EXPIRED	Expired certificate	Renew the server certificate and reload the gateway.
+QUERY_TIMEOUT	Query deadline exceeded	Inspect the execution plan and reduce scanned rows.

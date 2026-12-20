@@ -19,6 +19,7 @@ The command displays ranked matches from the included synthetic documentation. F
 - [Text Robustness Lab](text-robustness-lab/) compares word and character features on clean text and text with typos.
 - [Search Ranking Lab](search-ranking-lab/) compares two SQLite search rankings and evaluates them on labeled queries.
 - [Bakery Forecast](2026-12-20-bakery-forecast/) compares three baking policies when missed sales cost more than leftovers.
+- [Hybrid Search for Technical Docs](2026-12-20-hybrid-technical-search/) benchmarks BM25, local embeddings and weighted reciprocal rank fusion on troubleshooting queries.
 
 Each project has its own setup instructions, example commands, and an explanation of how it works.
 
