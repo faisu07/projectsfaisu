@@ -2,6 +2,8 @@
 
 How many items should a bakery make tomorrow if each missed sale costs three units and each leftover costs one?
 
+[Read the project write-up and view the cover image](project-writeup.md).
+
 ## Run from the repository root
 
 Use Python 3.10+ with the standard library. No downloads or training step are required.
