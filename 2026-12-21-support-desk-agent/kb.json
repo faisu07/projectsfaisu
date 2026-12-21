@@ -1,0 +1,18 @@
+{
+  "KB-11": {
+    "terms": "workspace invitation invite link expired invalid joining team",
+    "passage": "Ask a workspace owner to resend the invitation. Open the newest link using the invited email address."
+  },
+  "KB-22": {
+    "terms": "invoice receipt download copy PDF monthly invoices billing",
+    "passage": "Open Billing > Invoices, select the month and choose Download PDF. Only billing admins can download invoices."
+  },
+  "KB-33": {
+    "terms": "calendar sync events missing meetings delayed refresh",
+    "passage": "Open Calendar > Connections and check the last sync time. Select Refresh once and allow five minutes for events to appear."
+  },
+  "KB-44": {
+    "terms": "notification emails alerts missing inbox spam email",
+    "passage": "Check the spam folder and confirm that email alerts are enabled under Preferences > Notifications."
+  }
+}
