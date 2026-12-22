@@ -1,0 +1,328 @@
+[
+  {
+    "document": 1,
+    "lines": [
+      {
+        "line": 2,
+        "sku": "CABLE",
+        "qty": 3,
+        "cents": 425,
+        "order": {
+          "vendor": "NORTH",
+          "qty": 3,
+          "cents": 425
+        },
+        "receipts": {
+          "R1": 1,
+          "R2": 2
+        },
+        "batch_qty": 3,
+        "issues": [],
+        "variance_cents": 0
+      },
+      {
+        "line": 3,
+        "sku": "HUB",
+        "qty": 1,
+        "cents": 3000,
+        "order": {
+          "vendor": "NORTH",
+          "qty": 1,
+          "cents": 3000
+        },
+        "receipts": {
+          "R3": 1
+        },
+        "batch_qty": 1,
+        "issues": [],
+        "variance_cents": 0
+      }
+    ],
+    "issues": [],
+    "invoice": "A101",
+    "vendor": "NORTH",
+    "po": "P10",
+    "total": 4275,
+    "computed": 4275,
+    "status": "matched"
+  },
+  {
+    "document": 2,
+    "lines": [
+      {
+        "line": 2,
+        "sku": "CASE",
+        "qty": 2,
+        "cents": 900,
+        "order": {
+          "vendor": "NORTH",
+          "qty": 2,
+          "cents": 850
+        },
+        "receipts": {
+          "R4": 2
+        },
+        "batch_qty": 2,
+        "issues": [
+          "price_mismatch"
+        ],
+        "variance_cents": 100
+      }
+    ],
+    "issues": [
+      "price_mismatch"
+    ],
+    "invoice": "A102",
+    "vendor": "NORTH",
+    "po": "P11",
+    "total": 1800,
+    "computed": 1800,
+    "status": "review"
+  },
+  {
+    "document": 3,
+    "lines": [
+      {
+        "line": 2,
+        "sku": "STAND",
+        "qty": 1,
+        "cents": 2000,
+        "order": {
+          "vendor": "NORTH",
+          "qty": 1,
+          "cents": 2000
+        },
+        "receipts": {},
+        "batch_qty": 1,
+        "issues": [
+          "missing_receipt"
+        ],
+        "variance_cents": 0
+      }
+    ],
+    "issues": [
+      "missing_receipt"
+    ],
+    "invoice": "A103",
+    "vendor": "NORTH",
+    "po": "P12",
+    "total": 2000,
+    "computed": 2000,
+    "status": "review"
+  },
+  {
+    "document": 4,
+    "lines": [
+      {
+        "line": 2,
+        "sku": "MOUSE",
+        "qty": 2,
+        "cents": 1200,
+        "order": null,
+        "receipts": {},
+        "batch_qty": 2,
+        "issues": [
+          "missing_order_line"
+        ]
+      }
+    ],
+    "issues": [
+      "missing_order_line"
+    ],
+    "invoice": "A104",
+    "vendor": "NORTH",
+    "po": "P99",
+    "total": 2400,
+    "computed": 2400,
+    "status": "review"
+  },
+  {
+    "document": 5,
+    "lines": [
+      {
+        "line": 2,
+        "sku": "PAD",
+        "qty": 1,
+        "cents": 500,
+        "order": {
+          "vendor": "NORTH",
+          "qty": 1,
+          "cents": 500
+        },
+        "receipts": {
+          "R5": 1
+        },
+        "batch_qty": 2,
+        "issues": [
+          "over_order",
+          "over_received_qty"
+        ],
+        "variance_cents": 0
+      }
+    ],
+    "issues": [
+      "duplicate_invoice",
+      "over_order",
+      "over_received_qty"
+    ],
+    "invoice": "A105",
+    "vendor": "NORTH",
+    "po": "P14",
+    "total": 500,
+    "related_documents": [
+      5,
+      6
+    ],
+    "computed": 500,
+    "status": "review"
+  },
+  {
+    "document": 6,
+    "lines": [
+      {
+        "line": 2,
+        "sku": "PAD",
+        "qty": 1,
+        "cents": 500,
+        "order": {
+          "vendor": "NORTH",
+          "qty": 1,
+          "cents": 500
+        },
+        "receipts": {
+          "R5": 1
+        },
+        "batch_qty": 2,
+        "issues": [
+          "over_order",
+          "over_received_qty"
+        ],
+        "variance_cents": 0
+      }
+    ],
+    "issues": [
+      "duplicate_invoice",
+      "over_order",
+      "over_received_qty"
+    ],
+    "invoice": "A105",
+    "vendor": "NORTH",
+    "po": "P14",
+    "total": 500,
+    "related_documents": [
+      5,
+      6
+    ],
+    "computed": 500,
+    "status": "review"
+  },
+  {
+    "document": 7,
+    "lines": [
+      {
+        "line": 2,
+        "sku": "LAMP",
+        "qty": 2,
+        "cents": 1400,
+        "order": {
+          "vendor": "NORTH",
+          "qty": 2,
+          "cents": 1400
+        },
+        "receipts": {
+          "R6": 2
+        },
+        "batch_qty": 2,
+        "issues": [],
+        "variance_cents": 0
+      }
+    ],
+    "issues": [
+      "total_mismatch"
+    ],
+    "invoice": "A106",
+    "vendor": "NORTH",
+    "po": "P15",
+    "total": 2900,
+    "computed": 2800,
+    "status": "review"
+  },
+  {
+    "document": 8,
+    "lines": [
+      {
+        "line": 2,
+        "sku": "DESK",
+        "qty": 1,
+        "cents": 22000,
+        "order": {
+          "vendor": "NORTH",
+          "qty": 2,
+          "cents": 22000
+        },
+        "receipts": {
+          "R7": 1
+        },
+        "batch_qty": 2,
+        "issues": [
+          "over_received_qty"
+        ],
+        "variance_cents": 0
+      }
+    ],
+    "issues": [
+      "over_received_qty"
+    ],
+    "invoice": "A107",
+    "vendor": "NORTH",
+    "po": "P16",
+    "total": 22000,
+    "computed": 22000,
+    "status": "review"
+  },
+  {
+    "document": 9,
+    "lines": [
+      {
+        "line": 2,
+        "sku": "DESK",
+        "qty": 1,
+        "cents": 22000,
+        "order": {
+          "vendor": "NORTH",
+          "qty": 2,
+          "cents": 22000
+        },
+        "receipts": {
+          "R7": 1
+        },
+        "batch_qty": 2,
+        "issues": [
+          "over_received_qty"
+        ],
+        "variance_cents": 0
+      }
+    ],
+    "issues": [
+      "over_received_qty"
+    ],
+    "invoice": "A108",
+    "vendor": "NORTH",
+    "po": "P16",
+    "total": 22000,
+    "computed": 22000,
+    "status": "review"
+  },
+  {
+    "document": 10,
+    "lines": [],
+    "issues": [
+      "parse_error"
+    ],
+    "invoice": "A109",
+    "vendor": "NORTH",
+    "po": "P17",
+    "detail": "invalid item at line 2",
+    "status": "review"
+  }
+]

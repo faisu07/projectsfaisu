@@ -1,0 +1,40 @@
+Invoice A101 | Vendor NORTH | PO P10
+CABLE 3 x 4.25
+HUB 1 x 30.00
+Total USD 42.75
+---
+Invoice A102 | Vendor NORTH | PO P11
+CASE 2 x 9.00
+Total USD 18.00
+---
+Invoice A103 | Vendor NORTH | PO P12
+STAND 1 x 20.00
+Total USD 20.00
+---
+Invoice A104 | Vendor NORTH | PO P99
+MOUSE 2 x 12.00
+Total USD 24.00
+---
+Invoice A105 | Vendor NORTH | PO P14
+PAD 1 x 5.00
+Total USD 5.00
+---
+Invoice A105 | Vendor NORTH | PO P14
+PAD 1 x 5.00
+Total USD 5.00
+---
+Invoice A106 | Vendor NORTH | PO P15
+LAMP 2 x 14.00
+Total USD 29.00
+---
+Invoice A107 | Vendor NORTH | PO P16
+DESK 1 x 220.00
+Total USD 220.00
+---
+Invoice A108 | Vendor NORTH | PO P16
+DESK 1 x 220.00
+Total USD 220.00
+---
+Invoice A109 | Vendor NORTH | PO P17
+TRAY ? x 7.00
+Total USD 7.00
