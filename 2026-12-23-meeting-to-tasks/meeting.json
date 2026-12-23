@@ -1,0 +1,16 @@
+{
+  "meeting": "launch-17",
+  "date": "2026-12-23",
+  "team": ["Mira", "Dev", "Sam"],
+  "turns": [
+    ["01", "Mira", "I'll check the rollback script by tomorrow."],
+    ["02", "Dev", "Sam will run the mobile smoke tests by Friday."],
+    ["03", "Sam", "Could we move the launch?"],
+    ["04", "Mira", "Someone should update the status page by 2026-12-28."],
+    ["05", "Dev", "I will share the latency chart."],
+    ["06", "Sam", "I will not publish the build by Friday."],
+    ["07", "Mira", "We need to confirm the on-call rotation by next week."],
+    ["08", "Dev", "The dashboard is green."],
+    ["09", "Sam", "I'll archive the test logs by 2026-12-31."]
+  ]
+}

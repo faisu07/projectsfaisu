@@ -1,0 +1,78 @@
+{
+  "meeting": "launch-17",
+  "date": "2026-12-23",
+  "cards": {
+    "launch-17/01": {
+      "title": "check the rollback script",
+      "owner": "Mira",
+      "due": "2026-12-24",
+      "speaker": "Mira",
+      "quote": "I'll check the rollback script by tomorrow.",
+      "questions": [],
+      "confirmed": [],
+      "status": "Draft"
+    },
+    "launch-17/02": {
+      "title": "run the mobile smoke tests",
+      "owner": "Sam",
+      "due": "2026-12-25",
+      "speaker": "Dev",
+      "quote": "Sam will run the mobile smoke tests by Friday.",
+      "questions": [],
+      "confirmed": [],
+      "status": "Draft"
+    },
+    "launch-17/04": {
+      "title": "update the status page",
+      "owner": null,
+      "due": "2026-12-28",
+      "speaker": "Mira",
+      "quote": "Someone should update the status page by 2026-12-28.",
+      "questions": [
+        "Who owns this task?"
+      ],
+      "confirmed": [],
+      "status": "Clarify"
+    },
+    "launch-17/05": {
+      "title": "share the latency chart",
+      "owner": "Dev",
+      "due": null,
+      "speaker": "Dev",
+      "quote": "I will share the latency chart.",
+      "questions": [
+        "What is the due date (YYYY-MM-DD)?"
+      ],
+      "confirmed": [],
+      "status": "Clarify"
+    },
+    "launch-17/07": {
+      "title": "confirm the on-call rotation",
+      "owner": null,
+      "due": null,
+      "speaker": "Mira",
+      "quote": "We need to confirm the on-call rotation by next week.",
+      "questions": [
+        "Who owns this task?",
+        "What is the due date (YYYY-MM-DD)?"
+      ],
+      "confirmed": [],
+      "status": "Clarify"
+    },
+    "launch-17/09": {
+      "title": "archive the test logs",
+      "owner": "Sam",
+      "due": "2026-12-31",
+      "speaker": "Sam",
+      "quote": "I'll archive the test logs by 2026-12-31.",
+      "questions": [],
+      "confirmed": [],
+      "status": "Draft"
+    }
+  },
+  "skipped": [
+    "launch-17/03",
+    "launch-17/06",
+    "launch-17/08"
+  ]
+}
