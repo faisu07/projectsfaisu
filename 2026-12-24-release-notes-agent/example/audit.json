@@ -1,0 +1,127 @@
+{
+  "changes": [
+    {
+      "kind": "Added",
+      "text": "You can filter orders by warehouse.",
+      "sources": [
+        "I31",
+        "P71",
+        "C01",
+        "P77",
+        "C08"
+      ]
+    },
+    {
+      "kind": "Fixed",
+      "text": "CSV exports preserve leading zeros in postal codes.",
+      "sources": [
+        "I32",
+        "P72",
+        "C02"
+      ]
+    },
+    {
+      "kind": "Changed",
+      "text": "Order filters persist when you return from a detail page.",
+      "sources": [
+        "I36",
+        "P76",
+        "C06"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "pr": "P71",
+      "issue": "I31",
+      "linked": [
+        "C01"
+      ],
+      "proof": [
+        "C01"
+      ],
+      "decision": "draft"
+    },
+    {
+      "pr": "P72",
+      "issue": "I32",
+      "linked": [
+        "C02"
+      ],
+      "proof": [
+        "C02"
+      ],
+      "decision": "draft"
+    },
+    {
+      "pr": "P73",
+      "issue": "I33",
+      "linked": [
+        "C03"
+      ],
+      "proof": [],
+      "decision": "reverted"
+    },
+    {
+      "pr": "P74",
+      "issue": "I34",
+      "linked": [
+        "C04"
+      ],
+      "proof": [],
+      "decision": "unsupported_or_unsafe"
+    },
+    {
+      "pr": "P75",
+      "issue": "I35",
+      "linked": [
+        "C05"
+      ],
+      "proof": [
+        "C05"
+      ],
+      "decision": "internal"
+    },
+    {
+      "pr": "P76",
+      "issue": "I36",
+      "linked": [
+        "C06"
+      ],
+      "proof": [
+        "C06"
+      ],
+      "decision": "draft"
+    },
+    {
+      "pr": "P77",
+      "issue": "I31",
+      "linked": [
+        "C08"
+      ],
+      "proof": [
+        "C08"
+      ],
+      "decision": "duplicate"
+    },
+    {
+      "pr": "P78",
+      "issue": "I33",
+      "linked": [],
+      "proof": [],
+      "decision": "unmerged"
+    },
+    {
+      "pr": "P79",
+      "issue": "I99",
+      "linked": [],
+      "proof": [],
+      "decision": "missing_issue"
+    }
+  ],
+  "disabled": {
+    "C03": [
+      "C07"
+    ]
+  }
+}

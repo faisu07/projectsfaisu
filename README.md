@@ -23,6 +23,7 @@ The command displays ranked matches from the included synthetic documentation. F
 - [Support Desk Agent](2026-12-21-support-desk-agent/) drafts cited replies and routes unresolved tickets to a local SQLite review queue.
 - [Invoice Reconciliation Agent](2026-12-22-invoice-reconciliation-agent/) checks invoices against orders and receipts and produces a line-by-line exception report.
 - [Meeting-to-Tasks Automation](2026-12-23-meeting-to-tasks/) turns transcript commitments into a local task board with source quotes and clarification questions.
+- [Release Notes Agent](2026-12-24-release-notes-agent/) groups user-facing changes into a cited draft and logs reverted, duplicate and unsupported claims.
 
 Each project has its own setup instructions, example commands, and an explanation of how it works.
 

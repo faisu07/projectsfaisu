@@ -1,0 +1,31 @@
+{
+  "issues": [
+    {"id":"I31","title":"Filter the order list by warehouse","kind":"Added","public":true},
+    {"id":"I32","title":"CSV loses leading zeros","kind":"Fixed","public":true},
+    {"id":"I33","title":"Offer scheduled exports","kind":"Added","public":true},
+    {"id":"I34","title":"Reduce report latency","kind":"Changed","public":true},
+    {"id":"I35","title":"Clean up build cache","kind":"Changed","public":false},
+    {"id":"I36","title":"Keep filters during navigation","kind":"Changed","public":true}
+  ],
+  "prs": [
+    {"id":"P71","issue":"I31","merged":true,"note":"You can filter orders by warehouse."},
+    {"id":"P72","issue":"I32","merged":true,"note":"CSV exports preserve leading zeros in postal codes."},
+    {"id":"P73","issue":"I33","merged":true,"note":"You can schedule exports."},
+    {"id":"P74","issue":"I34","merged":true,"note":"Reports load 80% faster."},
+    {"id":"P75","issue":"I35","merged":true,"note":"Builds reuse cached dependencies."},
+    {"id":"P76","issue":"I36","merged":true,"note":"Order filters persist when you return from a detail page."},
+    {"id":"P77","issue":"I31","merged":true,"note":"You can filter orders by warehouse."},
+    {"id":"P78","issue":"I33","merged":false,"note":"You can schedule weekly exports."},
+    {"id":"P79","issue":"I99","merged":true,"note":"Offline mode is available."}
+  ],
+  "commits": [
+    {"id":"C01","pr":"P71","verified":"You can filter orders by warehouse."},
+    {"id":"C02","pr":"P72","verified":"CSV exports preserve leading zeros in postal codes."},
+    {"id":"C03","pr":"P73","verified":"You can schedule exports."},
+    {"id":"C04","pr":"P74","verified":"Reports reuse cached totals."},
+    {"id":"C05","pr":"P75","verified":"Builds reuse cached dependencies."},
+    {"id":"C06","pr":"P76","verified":"Order filters persist when you return from a detail page."},
+    {"id":"C07","reverts":"C03"},
+    {"id":"C08","pr":"P77","verified":"You can filter orders by warehouse."}
+  ]
+}
