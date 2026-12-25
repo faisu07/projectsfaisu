@@ -24,6 +24,7 @@ The command displays ranked matches from the included synthetic documentation. F
 - [Invoice Reconciliation Agent](2026-12-22-invoice-reconciliation-agent/) checks invoices against orders and receipts and produces a line-by-line exception report.
 - [Meeting-to-Tasks Automation](2026-12-23-meeting-to-tasks/) turns transcript commitments into a local task board with source quotes and clarification questions.
 - [Release Notes Agent](2026-12-24-release-notes-agent/) groups user-facing changes into a cited draft and logs reverted, duplicate and unsupported claims.
+- [Data Pipeline Recovery Assistant](2026-12-25-pipeline-recovery-assistant/) retries transient job failures, saves progress in SQLite and queues unresolved runs for review.
 
 Each project has its own setup instructions, example commands, and an explanation of how it works.
 

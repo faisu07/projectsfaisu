@@ -1,0 +1,9 @@
+{
+  "east": {"faults":[],"rows":[{"id":"E1","cents":1250},{"id":"E2","cents":375}]},
+  "west": {"faults":["THROTTLED"],"rows":[{"id":"W1","cents":800}]},
+  "north": {"faults":["TIMEOUT","TIMEOUT"],"rows":[{"id":"N1","cents":310}]},
+  "legacy": {"faults":[],"rows":[{"id":"L1","amount":56}]},
+  "returns": {"faults":[],"rows":[{"id":"R1","cents":10},{"id":"R1","cents":10}]},
+  "south": {"faults":[],"rows":[{"id":"S1","cents":900}]},
+  "drift": {"faults":[],"rows":[{"id":"D1","currency":"USD"}]}
+}

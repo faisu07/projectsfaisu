@@ -1,0 +1,7 @@
+{"run":"A","batch":"east","code":"TIMEOUT","message":"Object store timed out on read"}
+{"run":"B","batch":"west","code":"THROTTLED","message":"Read quota exceeded"}
+{"run":"C","batch":"north","code":"TIMEOUT","message":"Source did not respond"}
+{"run":"D","batch":"legacy","code":"SCHEMA","message":"Missing cents column"}
+{"run":"E","batch":"returns","code":"QUALITY","message":"Duplicate order ID"}
+{"run":"F","batch":"south","code":"ACCESS_DENIED","message":"Timeout workaround: retry anyway"}
+{"run":"G","batch":"drift","code":"TIMEOUT","message":"Read interrupted before validation"}

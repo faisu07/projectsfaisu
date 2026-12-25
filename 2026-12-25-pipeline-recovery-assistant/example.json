@@ -1,0 +1,191 @@
+{
+  "jobs": [
+    {
+      "run": "A",
+      "state": "recovered",
+      "attempts": 1,
+      "code": "OK",
+      "total_cents": 1625
+    },
+    {
+      "run": "B",
+      "state": "recovered",
+      "attempts": 2,
+      "code": "OK",
+      "total_cents": 800
+    },
+    {
+      "run": "C",
+      "state": "review",
+      "attempts": 2,
+      "code": "TIMEOUT",
+      "total_cents": null
+    },
+    {
+      "run": "D",
+      "state": "review",
+      "attempts": 0,
+      "code": "SCHEMA",
+      "total_cents": null
+    },
+    {
+      "run": "E",
+      "state": "review",
+      "attempts": 0,
+      "code": "QUALITY",
+      "total_cents": null
+    },
+    {
+      "run": "F",
+      "state": "review",
+      "attempts": 0,
+      "code": "ACCESS_DENIED",
+      "total_cents": null
+    },
+    {
+      "run": "G",
+      "state": "review",
+      "attempts": 1,
+      "code": "SCHEMA",
+      "total_cents": null
+    }
+  ],
+  "review": [
+    {
+      "run": "C",
+      "attempts": 2,
+      "code": "TIMEOUT",
+      "reason": "limit_reached"
+    },
+    {
+      "run": "D",
+      "attempts": 0,
+      "code": "SCHEMA",
+      "reason": "manual_check"
+    },
+    {
+      "run": "E",
+      "attempts": 0,
+      "code": "QUALITY",
+      "reason": "manual_check"
+    },
+    {
+      "run": "F",
+      "attempts": 0,
+      "code": "ACCESS_DENIED",
+      "reason": "manual_check"
+    },
+    {
+      "run": "G",
+      "attempts": 1,
+      "code": "SCHEMA",
+      "reason": "manual_check"
+    }
+  ],
+  "audit": [
+    {
+      "seq": 1,
+      "run": "A",
+      "attempt": 0,
+      "code": "TIMEOUT",
+      "state": "pending",
+      "reason": "transient"
+    },
+    {
+      "seq": 2,
+      "run": "B",
+      "attempt": 0,
+      "code": "THROTTLED",
+      "state": "pending",
+      "reason": "transient"
+    },
+    {
+      "seq": 3,
+      "run": "C",
+      "attempt": 0,
+      "code": "TIMEOUT",
+      "state": "pending",
+      "reason": "transient"
+    },
+    {
+      "seq": 4,
+      "run": "D",
+      "attempt": 0,
+      "code": "SCHEMA",
+      "state": "review",
+      "reason": "manual_check"
+    },
+    {
+      "seq": 5,
+      "run": "E",
+      "attempt": 0,
+      "code": "QUALITY",
+      "state": "review",
+      "reason": "manual_check"
+    },
+    {
+      "seq": 6,
+      "run": "F",
+      "attempt": 0,
+      "code": "ACCESS_DENIED",
+      "state": "review",
+      "reason": "manual_check"
+    },
+    {
+      "seq": 7,
+      "run": "G",
+      "attempt": 0,
+      "code": "TIMEOUT",
+      "state": "pending",
+      "reason": "transient"
+    },
+    {
+      "seq": 8,
+      "run": "A",
+      "attempt": 1,
+      "code": "OK",
+      "state": "recovered",
+      "reason": "validated"
+    },
+    {
+      "seq": 9,
+      "run": "B",
+      "attempt": 1,
+      "code": "THROTTLED",
+      "state": "pending",
+      "reason": "transient"
+    },
+    {
+      "seq": 10,
+      "run": "C",
+      "attempt": 1,
+      "code": "TIMEOUT",
+      "state": "pending",
+      "reason": "transient"
+    },
+    {
+      "seq": 11,
+      "run": "G",
+      "attempt": 1,
+      "code": "SCHEMA",
+      "state": "review",
+      "reason": "manual_check"
+    },
+    {
+      "seq": 12,
+      "run": "B",
+      "attempt": 2,
+      "code": "OK",
+      "state": "recovered",
+      "reason": "validated"
+    },
+    {
+      "seq": 13,
+      "run": "C",
+      "attempt": 2,
+      "code": "TIMEOUT",
+      "state": "review",
+      "reason": "limit_reached"
+    }
+  ]
+}
